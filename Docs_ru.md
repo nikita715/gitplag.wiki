@@ -117,7 +117,7 @@ Redink - система анализа схожести исходного ко�
 <tr>
 <td>responseUrl</td>
 <td>URL-адрес, по которому будет отправлен результат анализа</td>
-<td>LINK, PAIRS, FULL</td>
+<td></td>
 </tr>
 </table>
 
