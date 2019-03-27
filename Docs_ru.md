@@ -43,7 +43,7 @@ Redink - система анализа схожести исходного ко�
 <tr>
 <td>language</td>
 <td>Язык анализа</td>
-<td>[JAVA, PYTHON, CPP, CSHARP, ...]</td>
+<td>JAVA, PYTHON, CPP, CSHARP, ...</td>
 </tr>
 <tr>
 <td>branches</td>
@@ -53,7 +53,7 @@ Redink - система анализа схожести исходного ко�
 <tr>
 <td>analysisMode</td>
 <td>Уровень полноты парсинга результатов анализа</td>
-<td>[LINK, PAIRS, FULL]</td>
+<td>LINK, PAIRS, FULL</td>
 </tr>
 <tr>
 <td>filePatterns</td>
@@ -63,7 +63,7 @@ Redink - система анализа схожести исходного ко�
 <tr>
 <td>autoCloningEnabled</td>
 <td>Должны ли загружаться исходные файлы в систему автоматически</td>
-<td>[true, false]</td>
+<td>true, false</td>
 </tr>
 <tr>
 <td>periodicAnalysis</td>
@@ -74,5 +74,44 @@ Redink - система анализа схожести исходного ко�
 <td>periodicAnalysisDelay</td>
 <td>Раз в сколько минут выполняется периодический анализ</td>
 <td></td>
+</tr>
+</table>
+
+### Параметры анализа
+<table>
+<tr>
+<td>Параметр</td>
+<td>Описание</td>
+<td>Значения</td>
+</tr>
+<tr>
+<td>name</td>
+<td>Полное имя репозитория</td>
+<td>[имя_владельца/название]</td>
+</tr>
+<tr>
+<td>gitService</td>
+<td>Git-сервис репозитория</td>
+<td>GITHUB, BITBUCKET, GITLAB</td>
+</tr>
+<tr>
+<td>analyser</td>
+<td>Используемый анализатор</td>
+<td>MOSS, JPLAG</td>
+</tr>
+<tr>
+<td>language</td>
+<td>Язык анализа</td>
+<td>JAVA, PYTHON, CPP, CSHARP, ...</td>
+</tr>
+<tr>
+<td>branch</td>
+<td>Имя анализируемой ветки</td>
+<td></td>
+</tr>
+<tr>
+<td>mode</td>
+<td>Уровень полноты парсинга результатов анализа</td>
+<td>LINK, PAIRS, FULL</td>
 </tr>
 </table>
