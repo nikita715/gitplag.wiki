@@ -85,14 +85,19 @@ Redink - система анализа схожести исходного ко�
 <td>Значения</td>
 </tr>
 <tr>
-<td>name</td>
+<td><b>name</b></td>
 <td>Полное имя репозитория</td>
 <td>[имя_владельца/название]</td>
 </tr>
 <tr>
-<td>gitService</td>
+<td><b>gitService</b></td>
 <td>Git-сервис репозитория</td>
 <td>GITHUB, BITBUCKET, GITLAB</td>
+</tr>
+<tr>
+<td><b>branch</b></td>
+<td>Имя анализируемой ветки</td>
+<td></td>
 </tr>
 <tr>
 <td>analyser</td>
@@ -105,13 +110,10 @@ Redink - система анализа схожести исходного ко�
 <td>JAVA, PYTHON, CPP, CSHARP, ...</td>
 </tr>
 <tr>
-<td>branch</td>
-<td>Имя анализируемой ветки</td>
-<td></td>
-</tr>
-<tr>
 <td>mode</td>
 <td>Уровень полноты парсинга результатов анализа</td>
 <td>LINK, PAIRS, FULL</td>
 </tr>
 </table>
+
+По умолчанию используются параметры репозитория
