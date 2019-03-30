@@ -4,7 +4,7 @@
 2. Register in [Moss](http://moss.stanford.edu).
 3. When you get the email from Moss you should copy the code at the bottom and save it to the file with name _moss.pl_ in your prepared directory.
 4. Create a [PostgreSQL](https://www.postgresql.org) database on your machine.
-5. Create file env.list in your directory with the following content:
+5. Create file _env.list_ in your directory with the following content:
 
 ```
 REDINK_DATASOURCE_URL=jdbc:postgresql://host.docker.internal:[postgresql-port]/[database-name]
