@@ -17,5 +17,5 @@ REDINK_DATASOURCE_PASSWORD=[postgresql_password]
 ```
 export REDINK_SOURCE_DIR=path/to/your/directory
 docker pull nikstep/redink
-docker run -v $REDINK_SOURCE_DIR:/mnt/redink --env-file $REDINK_SOURCE_DIR/env.list  -p 8082:80 nikstep/redink
+docker run -v $REDINK_SOURCE_DIR:/mnt/redink --env-file $REDINK_SOURCE_DIR/env.list  -p 8082:80  --name redink nikstep/redink
 ```
