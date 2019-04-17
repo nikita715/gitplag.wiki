@@ -1,1 +1,1 @@
-Welcome to the redink wiki!
+Welcome to the gitplag wiki!
