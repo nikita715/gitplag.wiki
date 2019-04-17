@@ -1,4 +1,4 @@
-Redink is a system for analyzing the similarity of source code in educational git repositories.
+Gitplag is a system for analyzing the similarity of source code in educational git repositories.
 
 The system is designed to compare the contents of source code files which are located in forks of a repository. It supports github, gitlab and bitbucket repositories.
 
