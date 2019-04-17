@@ -7,15 +7,15 @@
 5. Create file _env.list_ in your directory with the following content:
 
 ```
-REDINK_DATASOURCE_URL=jdbc:postgresql://host.docker.internal:[postgresql-port]/[database-name]
-REDINK_DATASOURCE_USERNAME=[postgresql_username]
-REDINK_DATASOURCE_PASSWORD=[postgresql_password]
+GITPLAG_DATASOURCE_URL=jdbc:postgresql://host.docker.internal:[postgresql-port]/[database-name]
+GITPLAG_DATASOURCE_USERNAME=[postgresql_username]
+GITPLAG_DATASOURCE_PASSWORD=[postgresql_password]
 ```
 
 6. Run the folowing commands:
 
 ```
-export REDINK_SOURCE_DIR=path/to/your/directory
-docker pull nikstep/redink
-docker run -v $REDINK_SOURCE_DIR:/mnt/redink --env-file $REDINK_SOURCE_DIR/env.list  -p 8082:80  --name redink nikstep/redink
+export GITPLAG_SOURCE_DIR=path/to/your/directory
+docker pull nikstep/gitplag
+docker run -v $GITPLAG_SOURCE_DIR:/mnt/gitplag --env-file $GITPLAG_SOURCE_DIR/env.list  -p 8082:80  --name gitplag nikstep/gitplag
 ```
