@@ -1,21 +1,20 @@
 # How to run the application
 
-1. Create a directory on your machine that will be used by the application.
-2. Register in [Moss](http://moss.stanford.edu) and find the id in the received email.
-3. Create a [PostgreSQL](https://www.postgresql.org) database on your machine.
-4. Create file _env.list_ in your directory with the following content:
+1. Register in [Moss](http://moss.stanford.edu) and find id in the received email.
+2. Download the [docker-compose](https://github.com/nikita715/gitplag/blob/master/docker/docker-compose.yml) file and the [.env](https://github.com/nikita715/gitplag/blob/master/docker/.env) file to your machine and place them in one directory.
+3. Specify parameter values in the .env file:
 
-```
-GITPLAG_DATASOURCE_URL=jdbc:postgresql://host.docker.internal:[postgresql-port]/[database-name]
-GITPLAG_DATASOURCE_USERNAME=[postgresql_username]
-GITPLAG_DATASOURCE_PASSWORD=[postgresql_password]
-GITPLAG_MOSS_ID=[mossId]
-```
+| Parameter        | Value           |
+| ------------- |-------------|
+|**POSTGRES_DB**|Name of the database|
+|**POSTGRES_USER**|Database username|
+|**POSTGRES_PASSWORD**|Database password|
+|**gitplag_directory**|Application data directory|
+|**ui_port**|Port of the user interface|
+|server_url|URL address of the server. Default is http://localhost|
+|GITPLAG_GITHUB_AUTH|Github authentication header|
+|GITPLAG_GITLAB_AUTH|Gitlab authentication header|
+|GITPLAG_BITBUCKET_AUTH|Bitbucket authentication header|
 
-5. Run the folowing commands:
-
-```
-export GITPLAG_SOURCE_DIR=path/to/your/directory
-docker pull nikstep/gitplag
-docker run -v $GITPLAG_SOURCE_DIR:/mnt/gitplag --env-file $GITPLAG_SOURCE_DIR/env.list  -p 8082:80  --name gitplag nikstep/gitplag
-```
+4. Run the following command:
+`docker-compose up`
