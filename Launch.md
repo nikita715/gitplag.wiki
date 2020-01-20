@@ -11,8 +11,8 @@
 |**POSTGRES_PASSWORD**|Database password|
 |**gitplag_directory**|Application data directory|
 |**ui_port**|Port of the user interface|
-|**gitplag_version**|Version of gitplag images are [here](https://hub.docker.com/r/nikstep/gitplag/tags)|
-|**flaxo_version**|Version of [data2graph](https://github.com/tcibinan/data2graph) image is [here](https://hub.docker.com/r/flaxo/data2graph/tags)|
+|**gitplag_version**|Versions of gitplag images are [here](https://hub.docker.com/r/nikstep/gitplag/tags)|
+|**flaxo_version**|Versions of [data2graph](https://github.com/tcibinan/data2graph) image are [here](https://hub.docker.com/r/flaxo/data2graph/tags)|
 |server_url|URL address of the server. Default is http://localhost|
 |GITPLAG_GITHUB_AUTH|Github authentication header|
 |GITPLAG_GITLAB_AUTH|Gitlab authentication header|
