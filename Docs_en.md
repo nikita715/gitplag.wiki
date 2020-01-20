@@ -2,7 +2,7 @@ Gitplag is a system for analyzing the similarity of pull requests of a git repos
 
 Using this system, you can compare the contents of source code files that are in the pull requests of a repository, which is connected to Gitplag. Gitplag supports Github, Gitlab and Bitbucket repositories.
 
-Files of each pull request are combined, after which they are compared with each other using code similarity analyzers. As a result, you can see the percentage of similarity of their code and see similar sections. Analysis results can also be seen in the graph representation.
+Files of each pull request are combined, after which they are compared with each other using code similarity analyzers. As a result, you can see the percentage of similarity of their code and see similar sections. Analysis results can also be seen in [the graph representation](https://github.com/tcibinan/data2graph).
 
 Gitplag uses [Moss](http://moss.stanford.edu/) and [JPlag](http://jplag.ipd.kit.edu/) to analyze the similarity of code. It can also use both of them at once.
 
