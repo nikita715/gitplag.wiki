@@ -14,7 +14,7 @@
 |**gitplag_version**|Version of gitplag images are [here](https://hub.docker.com/r/nikstep/gitplag/tags)|
 |**flaxo_version**|Version of [data2graph](https://github.com/tcibinan/data2graph) image is [here](https://hub.docker.com/r/flaxo/data2graph/tags)|
 |server_url|URL address of the server. Default is http://localhost|
-|GITPLAG_GITHUB_AUTH|Github authentication header|
+|GITPLAG_GITHUB_AUTH|[Github authentication header](https://github.com/settings/tokens/new)|
 |GITPLAG_GITLAB_AUTH|Gitlab authentication header|
 |GITPLAG_BITBUCKET_AUTH|Bitbucket authentication header|
 
