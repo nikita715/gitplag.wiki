@@ -14,9 +14,11 @@
 |**gitplag_version**|Version of gitplag images are [here](https://hub.docker.com/r/nikstep/gitplag/tags)|
 |**flaxo_version**|Version of [data2graph](https://github.com/tcibinan/data2graph) image is [here](https://hub.docker.com/r/flaxo/data2graph/tags)|
 |server_url|URL address of the server. Default is http://localhost|
-|GITPLAG_GITHUB_AUTH|[Github authentication header](https://github.com/settings/tokens/new)|
+|GITPLAG_GITHUB_AUTH|Github authentication header|
 |GITPLAG_GITLAB_AUTH|Gitlab authentication header|
 |GITPLAG_BITBUCKET_AUTH|Bitbucket authentication header|
+
+Set the authentication header if you want to use private repositories. For Github, obtain a token with access to repo [here](https://github.com/settings/tokens/new) and set the Github variable as `token <token>`.
 
 4. Run the following command:
 `docker-compose up`
