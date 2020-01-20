@@ -6,13 +6,13 @@
 
 | Parameter        | Value           |
 | ------------- |-------------|
-|**POSTGRES_DB**|Name of the database|
+|**POSTGRES_DB**|Name of the database (i.e. _gitplag_)|
 |**POSTGRES_USER**|Database username|
 |**POSTGRES_PASSWORD**|Database password|
 |**gitplag_directory**|Application data directory|
 |**ui_port**|Port of the user interface|
 |**gitplag_version**|Version of gitplag images are [here](https://hub.docker.com/r/nikstep/gitplag/tags)|
-|**flaxo_version**|Version of [data2graph](https://github.com/tcibinan/data2graph/releases) image is [here](https://hub.docker.com/r/flaxo/data2graph/tags)|
+|**flaxo_version**|Version of [data2graph](https://github.com/tcibinan/data2graph) image is [here](https://hub.docker.com/r/flaxo/data2graph/tags)|
 |server_url|URL address of the server. Default is http://localhost|
 |GITPLAG_GITHUB_AUTH|Github authentication header|
 |GITPLAG_GITLAB_AUTH|Gitlab authentication header|
@@ -20,3 +20,4 @@
 
 4. Run the following command:
 `docker-compose up`
+5. Open localhost:_ui_port_
