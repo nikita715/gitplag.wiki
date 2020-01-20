@@ -1,8 +1,8 @@
 # How to run the application
 
-1. Register in [Moss](http://moss.stanford.edu) and find id in the received email.
-2. Download the [docker-compose](https://github.com/nikita715/gitplag/blob/master/docker/docker-compose.yml) file and the [.env](https://github.com/nikita715/gitplag/blob/master/docker/.env) file to your machine and place them in one directory.
-3. Specify parameter values in the .env file:
+1. Register in [Moss](http://moss.stanford.edu) and find the id in the received email.
+2. Download the [docker-compose](https://github.com/nikita715/gitplag/blob/master/docker/docker-compose.yml) file and the [.env](https://raw.githubusercontent.com/gitplag/gitplag/master/docker/.env) file to your machine and place them in one directory.
+3. Specify parameter values in the .env file. Bold ones are mandatory:
 
 | Parameter        | Value           |
 | ------------- |-------------|
@@ -11,6 +11,8 @@
 |**POSTGRES_PASSWORD**|Database password|
 |**gitplag_directory**|Application data directory|
 |**ui_port**|Port of the user interface|
+|**gitplag_version**|Version of gitplag images are [here](https://hub.docker.com/r/nikstep/gitplag/tags)|
+|**flaxo_version**|Version of [data2graph](https://github.com/tcibinan/data2graph/releases) image is [here](https://hub.docker.com/r/flaxo/data2graph/tags)|
 |server_url|URL address of the server. Default is http://localhost|
 |GITPLAG_GITHUB_AUTH|Github authentication header|
 |GITPLAG_GITLAB_AUTH|Gitlab authentication header|
