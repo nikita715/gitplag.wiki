@@ -1,7 +1,7 @@
 # How to run the application
 
 1. Register in [Moss](http://moss.stanford.edu) and find the id in the received email.
-2. Download the [docker-compose file](https://github.com/nikita715/gitplag/blob/master/docker/docker-compose.yml) and the [.env file](https://raw.githubusercontent.com/gitplag/gitplag/master/docker/.env) to your machine and place them in one directory.
+2. Download the [docker-compose file](https://raw.githubusercontent.com/gitplag/gitplag/master/docker/docker-compose.yml) and the [.env file](https://raw.githubusercontent.com/gitplag/gitplag/master/docker/.env) to your machine and place them in one directory.
 3. Specify parameter values in the .env file. Bold ones are mandatory:
 
 | Parameter        | Value           |
