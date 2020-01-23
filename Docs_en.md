@@ -12,6 +12,8 @@ To use Gitplag with a repository, its pull requests must be made from branches w
 
 Gitplag can automatically download files from pull requests once they are updated. You can create a webhook in the repository settings of this git-service with the address _[public URL of the server]/webhook/[git-service name]_, for example, http://0.0.0.0:8080/webhook/github, and with push and pull_request events.
 
+API is available at `/swagger-ui.html`.
+
 ### How to analyze a branch
 1. Run the system.
 2. Create a record of the repository.
